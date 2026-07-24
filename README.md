@@ -13,7 +13,7 @@ Il regroupe une implémentation complète de communications réseau en C via l'A
   * Envoi d'un message d'accueil et d'acquittements (*ACK*) à la réception des données.
 * **Client TCP (`client_tcp.c`) :**
   * Connexion au serveur via son nom d'hôte ou son IP.
-  * Boucle interactive de lecture de la saisie utilisateur (`stdin`) et envoi en continu avec attente de l'acquittement[cite: 3].
+  * Boucle interactive de lecture de la saisie utilisateur (`stdin`) et envoi en continu avec attente de l'acquittement.
 
 ### 2. Mode UDP (`SOCK_DGRAM`)
 * **Serveur UDP (`server_udp.c`) :** Attente et réception de datagrammes en mode non connecté (`recvfrom`).
